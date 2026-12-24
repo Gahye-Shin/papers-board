@@ -1,12 +1,11 @@
 :root {
-  --bg: #f6f3ec; --card: #fffdf8; --ink: #1d1b19; --muted: #6b665e; --line: #ddd6c8;
-  --chip: #ece7dc; --accent: #8a4fe8; --accent-soft: #efe6fd; --new: #c2410c; --star: #d99a00;
-  --serif: "Libre Caslon Text", Georgia, serif; --sans: "IBM Plex Sans", system-ui, sans-serif;
-}
-:root {
   --bg: #ffffff; --card: #ffffff; --ink: #1d1b19; --muted: #6b665e; --line: #ddd6c8;
   --chip: #ece7dc; --accent: #8a4fe8; --accent-soft: #efe6fd; --new: #c2410c; --star: #d99a00;
   --serif: Arial, "Malgun Gothic", "맑은 고딕", sans-serif; --sans: Arial, "Malgun Gothic", "맑은 고딕", sans-serif;
+}
+:root[data-theme="dark"] {
+  --bg: #151413; --card: #1e1c1a; --ink: #ece7de; --muted: #a39d92; --line: #36322d;
+  --chip: #2a2723; --accent: #a97cf5; --accent-soft: #2e2442; --new: #fb923c;
 }
 * { box-sizing: border-box; }
 body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.55 var(--sans); }
